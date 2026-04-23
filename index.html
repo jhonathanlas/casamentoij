@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ilan & Jhonathan — 02.05.2026</title>
+
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+
     <style>
         * {
             margin: 0;
@@ -14,719 +16,243 @@
         }
         
          :root {
-            --sage: #7a8c6e;
-            --sage-light: #a8bc96;
-            --sage-dark: #4a5c3e;
-            --cream: #f5f0e8;
-            --warm-white: #fefcf8;
-            --navy: #2c3e50;
-            --gold: #c9a84c;
-            --text: #3a3a3a;
-            --muted: #777;
+            --blue: #3f5f78;
+            --blue-light: #d6e3ec;
+            --blue-dark: #243f54;
+            --green: #6e8f7a;
+            --green-light: #dbe7df;
+            --green-dark: #3f5f4c;
+            --cream: #f7f5f0;
+            --accent: #c9a96a;
+            --text: #2c3e50;
+            --muted: #7b8b91;
         }
         
         body {
             font-family: 'Raleway', sans-serif;
             background: var(--cream);
             color: var(--text);
-            min-height: 100vh;
         }
         /* HERO */
         
         .hero {
-            background: linear-gradient(160deg, var(--sage-dark) 0%, var(--sage) 50%, var(--sage-light) 100%);
-            padding: 60px 24px 50px;
+            background: linear-gradient(160deg, #243f54 0%, #3f5f4c 60%, #6e8f7a 100%);
+            padding: 60px 20px;
             text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .hero::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-        }
-        
-        .monogram {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-size: 18px;
-            color: rgba(255, 255, 255, 0.7);
-            letter-spacing: 4px;
-            margin-bottom: 16px;
+            color: white;
         }
         
         .hero h1 {
             font-family: 'Playfair Display', serif;
-            font-size: 42px;
-            font-weight: 400;
-            color: white;
-            line-height: 1.15;
-            margin-bottom: 8px;
+            font-size: 40px;
         }
         
-        .hero h1 span {
+        .hero span {
             display: block;
             font-style: italic;
         }
         
         .date-line {
-            font-size: 13px;
-            letter-spacing: 5px;
-            color: rgba(255, 255, 255, 0.65);
-            margin-bottom: 20px;
-            text-transform: uppercase;
+            margin: 10px 0;
+            letter-spacing: 4px;
+            font-size: 12px;
+            opacity: 0.7;
         }
         
-        .divider-ornament {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-            margin: 20px 0;
-        }
-        
-        .divider-ornament::before,
-        .divider-ornament::after {
-            content: '';
-            height: 1px;
-            width: 60px;
-            background: rgba(255, 255, 255, 0.35);
-        }
-        
-        .divider-ornament span {
-            color: var(--gold);
-            font-size: 18px;
-        }
-        
-        .tagline {
-            font-size: 14px;
-            color: rgba(255, 255, 255, 0.75);
-            font-weight: 300;
-            letter-spacing: 1px;
-            line-height: 1.7;
+        .divider {
+            margin: 20px auto;
+            color: var(--accent);
         }
         /* COUNTDOWN */
         
-        .countdown-bar {
-            background: var(--navy);
-            padding: 20px 24px;
-            text-align: center;
-        }
-        
-        .countdown-bar p {
-            font-size: 11px;
-            letter-spacing: 3px;
-            color: rgba(255, 255, 255, 0.5);
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-        
-        .countdown-grid {
-            display: flex;
-            justify-content: center;
-            gap: 16px;
-        }
-        
-        .cd-item {
-            text-align: center;
-        }
-        
-        .cd-num {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 8px;
-            width: 56px;
-            height: 52px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 22px;
-            font-weight: 500;
+        .countdown {
+            background: var(--blue-dark);
             color: white;
-            font-family: 'Playfair Display', serif;
-        }
-        
-        .cd-label {
-            font-size: 10px;
-            color: rgba(255, 255, 255, 0.4);
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-top: 6px;
-        }
-        /* SECTION HEADER */
-        
-        .section-header {
             text-align: center;
-            padding: 44px 24px 24px;
+            padding: 20px;
         }
         
-        .section-label {
-            font-size: 11px;
-            letter-spacing: 4px;
-            color: var(--sage);
-            text-transform: uppercase;
+        .grid {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .box {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 10px;
+            border-radius: 10px;
+            width: 60px;
+        }
+        /* SECTION */
+        
+        .section {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        .title {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
             margin-bottom: 10px;
         }
         
-        .section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 28px;
-            font-weight: 400;
-            color: var(--navy);
-            margin-bottom: 10px;
-        }
-        
-        .section-desc {
+        .desc {
             font-size: 14px;
             color: var(--muted);
-            line-height: 1.7;
-            max-width: 340px;
-            margin: 0 auto;
-            font-weight: 300;
         }
-        /* UPLOAD AREA */
+        /* UPLOAD */
         
-        .upload-zone {
-            margin: 0 20px 32px;
-            border: 2px dashed var(--sage-light);
-            border-radius: 16px;
-            padding: 40px 24px;
+        .upload {
+            margin: 20px;
+            border: 2px dashed var(--blue-light);
+            padding: 30px;
+            border-radius: 15px;
             text-align: center;
             background: white;
-            cursor: pointer;
-            transition: all 0.3s;
-            position: relative;
         }
         
-        .upload-zone:hover,
-        .upload-zone.drag-over {
-            border-color: var(--sage-dark);
-            background: #f0f5ec;
-        }
-        
-        .upload-icon {
-            width: 56px;
-            height: 56px;
-            background: var(--cream);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 16px;
-        }
-        
-        .upload-icon svg {
-            width: 26px;
-            height: 26px;
-        }
-        
-        .upload-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 18px;
-            color: var(--navy);
-            margin-bottom: 6px;
-        }
-        
-        .upload-hint {
-            font-size: 13px;
-            color: var(--muted);
-            margin-bottom: 20px;
-            line-height: 1.6;
-        }
-        
-        .upload-btn {
-            background: var(--sage-dark);
+        .btn {
+            background: var(--green-dark);
             color: white;
             border: none;
-            padding: 12px 28px;
-            border-radius: 40px;
-            font-size: 13px;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            font-family: 'Raleway', sans-serif;
-            font-weight: 500;
+            padding: 12px 25px;
+            border-radius: 30px;
+            margin-top: 10px;
             cursor: pointer;
-            transition: background 0.2s;
         }
         
-        .upload-btn:hover {
-            background: var(--sage);
+        .btn:hover {
+            background: var(--green);
         }
         
-        #file-input {
-            display: none;
-        }
-        /* SENDER NAME */
-        
-        .name-input-wrap {
-            margin: 0 20px 16px;
-            background: white;
-            border-radius: 12px;
-            border: 1px solid #e0ddd6;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            padding: 0 16px;
-            gap: 10px;
-        }
-        
-        .name-input-wrap svg {
-            width: 18px;
-            height: 18px;
-            flex-shrink: 0;
-        }
-        
-        .name-input-wrap input {
-            border: none;
-            outline: none;
-            font-family: 'Raleway', sans-serif;
-            font-size: 14px;
-            padding: 14px 0;
-            flex: 1;
-            background: transparent;
-            color: var(--text);
-        }
-        
-        .name-input-wrap input::placeholder {
-            color: #bbb;
-        }
-        /* PREVIEW */
-        
-        .preview-section {
-            margin: 0 20px 16px;
-        }
-        
-        .preview-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 6px;
-        }
-        
-        .preview-item {
-            aspect-ratio: 1;
-            border-radius: 8px;
-            overflow: hidden;
-            background: #e8e4dc;
-            position: relative;
-        }
-        
-        .preview-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        
-        .preview-item .remove-btn {
-            position: absolute;
-            top: 4px;
-            right: 4px;
-            width: 22px;
-            height: 22px;
-            background: rgba(0, 0, 0, 0.55);
-            border-radius: 50%;
-            border: none;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            font-size: 12px;
-            font-weight: 700;
-            line-height: 1;
-        }
-        /* SUBMIT */
-        
-        .submit-wrap {
-            margin: 0 20px 40px;
-        }
-        
-        .submit-btn {
-            width: 100%;
-            background: var(--sage-dark);
-            color: white;
-            border: none;
-            padding: 16px;
-            border-radius: 12px;
-            font-size: 14px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            font-family: 'Raleway', sans-serif;
-            font-weight: 500;
-            cursor: pointer;
-            transition: all 0.2s;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-        }
-        
-        .submit-btn:hover {
-            background: var(--sage);
-        }
-        
-        .submit-btn:disabled {
-            background: #bbb;
-            cursor: not-allowed;
+        input {
+            width: 90%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            margin: 20px;
         }
         /* GALLERY */
         
-        .gallery-wrap {
-            padding: 0 20px 60px;
-        }
-        
-        .gallery-grid {
+        .gallery {
+            padding: 20px;
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 8px;
+            gap: 10px;
         }
         
-        .gallery-card {
-            border-radius: 12px;
-            overflow: hidden;
+        .card {
             background: white;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
-            animation: fadeUp 0.4s ease;
+            border-radius: 10px;
+            overflow: hidden;
         }
         
-        @keyframes fadeUp {
-            from {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        
-        .gallery-card img {
+        .card img {
             width: 100%;
-            aspect-ratio: 1;
+            height: 150px;
             object-fit: cover;
-            display: block;
         }
         
-        .gallery-meta {
-            padding: 8px 10px;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-        
-        .avatar-circle {
-            width: 24px;
-            height: 24px;
-            border-radius: 50%;
-            background: var(--sage);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 10px;
-            font-weight: 600;
-            color: white;
-            flex-shrink: 0;
-        }
-        
-        .gallery-name {
+        .card p {
+            padding: 5px;
             font-size: 12px;
             color: var(--muted);
-            font-weight: 400;
-        }
-        /* SUCCESS TOAST */
-        
-        .toast {
-            position: fixed;
-            bottom: 32px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: var(--sage-dark);
-            color: white;
-            padding: 14px 24px;
-            border-radius: 40px;
-            font-size: 13px;
-            font-family: 'Raleway', sans-serif;
-            letter-spacing: 0.5px;
-            opacity: 0;
-            transition: opacity 0.3s;
-            pointer-events: none;
-            white-space: nowrap;
-            z-index: 999;
-        }
-        
-        .toast.show {
-            opacity: 1;
         }
         /* FOOTER */
         
-        .footer {
-            background: var(--navy);
-            padding: 32px 24px;
+        footer {
+            background: var(--blue-dark);
+            color: white;
             text-align: center;
-        }
-        
-        .footer p {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            color: rgba(255, 255, 255, 0.5);
-            font-size: 14px;
-            line-height: 1.8;
-        }
-        
-        .footer .hearts {
-            color: var(--gold);
-            font-size: 16px;
-            margin: 10px 0;
-            display: block;
-        }
-        
-        .empty-gallery {
-            text-align: center;
-            padding: 40px 0;
-            color: var(--muted);
-            font-size: 14px;
-            font-style: italic;
+            padding: 30px;
+            margin-top: 30px;
         }
     </style>
 </head>
 
 <body>
 
-    <!-- HERO -->
-    <section class="hero">
-        <div class="monogram">I & J</div>
-        <h1>Ilan<span>& Jhonathan</span></h1>
+    <div class="hero">
+        <h1>Ilan <span>& Jhonathan</span></h1>
         <p class="date-line">02 · 05 · 2026</p>
-        <div class="divider-ornament"><span>✦</span></div>
-        <p class="tagline">Compartilhe os momentos mais especiais<br>do nosso grande dia</p>
-    </section>
+        <div class="divider">✦</div>
+        <p>Compartilhe os momentos mais especiais do nosso grande dia</p>
+    </div>
 
-    <!-- COUNTDOWN -->
-    <div class="countdown-bar">
-        <p>Contagem regressiva para o grande dia</p>
-        <div class="countdown-grid">
-            <div class="cd-item">
-                <div class="cd-num" id="cd-days">—</div>
-                <div class="cd-label">Dias</div>
-            </div>
-            <div class="cd-item">
-                <div class="cd-num" id="cd-hours">—</div>
-                <div class="cd-label">Horas</div>
-            </div>
-            <div class="cd-item">
-                <div class="cd-num" id="cd-mins">—</div>
-                <div class="cd-label">Min</div>
-            </div>
-            <div class="cd-item">
-                <div class="cd-num" id="cd-secs">—</div>
-                <div class="cd-label">Seg</div>
-            </div>
+    <div class="countdown">
+        <p>Contagem regressiva</p>
+        <div class="grid">
+            <div class="box" id="d">0</div>
+            <div class="box" id="h">0</div>
+            <div class="box" id="m">0</div>
+            <div class="box" id="s">0</div>
         </div>
     </div>
 
-    <!-- UPLOAD SECTION -->
-    <div class="section-header">
-        <p class="section-label">Álbum coletivo</p>
-        <h2 class="section-title">Suas fotos, nossa história</h2>
-        <p class="section-desc">Clique abaixo para enviar as fotos que você tirou no casamento. Elas farão parte do nosso álbum para sempre 💚</p>
+    <div class="section">
+        <div class="title">Suas fotos, nossa história</div>
+        <p class="desc">Envie fotos do casamento 💚</p>
     </div>
 
-    <!-- NAME INPUT -->
-    <div class="name-input-wrap">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2">
-    <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
-  </svg>
-        <input type="text" id="sender-name" placeholder="Seu nome (para identificar as fotos)" maxlength="40">
+    <input type="text" id="name" placeholder="Seu nome">
+
+    <div class="upload">
+        <input type="file" id="file" multiple>
+        <br>
+        <button class="btn" onclick="upload()">Enviar fotos</button>
     </div>
 
-    <!-- UPLOAD ZONE -->
-    <div class="upload-zone" id="upload-zone">
-        <input type="file" id="file-input" accept="image/*" multiple>
-        <div class="upload-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="var(--sage-dark)" stroke-width="2">
-      <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
-      <polyline points="17 8 12 3 7 8"/>
-      <line x1="12" y1="3" x2="12" y2="15"/>
-    </svg>
-        </div>
-        <p class="upload-title">Toque para escolher fotos</p>
-        <p class="upload-hint">Você pode selecionar várias fotos de uma vez.<br>JPG, PNG ou HEIC</p>
-        <button class="upload-btn" onclick="document.getElementById('file-input').click()">Selecionar Fotos</button>
-    </div>
+    <div class="gallery" id="gallery"></div>
 
-    <!-- PREVIEW -->
-    <div class="preview-section" id="preview-section" style="display:none">
-        <div class="preview-grid" id="preview-grid"></div>
-    </div>
-
-    <!-- SUBMIT -->
-    <div class="submit-wrap" id="submit-wrap" style="display:none">
-        <button class="submit-btn" id="submit-btn" onclick="submitPhotos()">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
-      <path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/>
-      <polyline points="16 6 12 2 8 6"/>
-      <line x1="12" y1="2" x2="12" y2="15"/>
-    </svg>
-    Enviar fotos
-  </button>
-    </div>
-
-    <!-- GALLERY SECTION -->
-    <div class="section-header">
-        <p class="section-label">Galeria</p>
-        <h2 class="section-title">Momentos compartilhados</h2>
-    </div>
-
-    <div class="gallery-wrap">
-        <div class="gallery-grid" id="gallery-grid">
-            <div class="empty-gallery" style="grid-column: span 2;">As primeiras fotos aparecerão aqui ✨</div>
-        </div>
-    </div>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <span class="hearts">✦ ✦ ✦</span>
-        <p>Obrigado por fazer parte<br>do nosso dia mais especial.</p>
-        <span class="hearts" style="margin-top:14px;">I & J — 02.05.2026</span>
+    <footer>
+        Obrigado por fazer parte do nosso dia 💚
     </footer>
 
-    <div class="toast" id="toast">Fotos enviadas com sucesso! 💚</div>
-
     <script>
-        const wedding = new Date('2026-05-02T16:00:00');
+        const data = new Date("2026-05-02T16:00:00");
 
-        function updateCountdown() {
-            const now = new Date();
-            let diff = wedding - now;
-            if (diff < 0) {
-                document.getElementById('cd-days').textContent = '0';
-                document.getElementById('cd-hours').textContent = '0';
-                document.getElementById('cd-mins').textContent = '0';
-                document.getElementById('cd-secs').textContent = '0';
-                return;
+        function countdown() {
+            let diff = data - new Date();
+
+            let d = Math.floor(diff / 86400000);
+            let h = Math.floor(diff / 3600000) % 24;
+            let m = Math.floor(diff / 60000) % 60;
+            let s = Math.floor(diff / 1000) % 60;
+
+            document.getElementById("d").innerText = d;
+            document.getElementById("h").innerText = h;
+            document.getElementById("m").innerText = m;
+            document.getElementById("s").innerText = s;
+        }
+
+        setInterval(countdown, 1000);
+
+        function upload() {
+            let files = document.getElementById("file").files;
+            let name = document.getElementById("name").value || "Convidado";
+            let gallery = document.getElementById("gallery");
+
+            for (let file of files) {
+                let reader = new FileReader();
+
+                reader.onload = function(e) {
+                    let card = document.createElement("div");
+                    card.className = "card";
+
+                    card.innerHTML = `
+            <img src="${e.target.result}">
+            <p>${name}</p>
+          `;
+
+                    gallery.appendChild(card);
+                }
+
+                reader.readAsDataURL(file);
             }
-            const d = Math.floor(diff / 86400000);
-            diff -= d * 86400000;
-            const h = Math.floor(diff / 3600000);
-            diff -= h * 3600000;
-            const m = Math.floor(diff / 60000);
-            diff -= m * 60000;
-            const s = Math.floor(diff / 1000);
-            document.getElementById('cd-days').textContent = d;
-            document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
-            document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
-            document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
-        }
-        updateCountdown();
-        setInterval(updateCountdown, 1000);
-
-        let selectedFiles = [];
-        const fileInput = document.getElementById('file-input');
-        const uploadZone = document.getElementById('upload-zone');
-        const previewGrid = document.getElementById('preview-grid');
-        const previewSection = document.getElementById('preview-section');
-        const submitWrap = document.getElementById('submit-wrap');
-
-        fileInput.addEventListener('change', e => addFiles(Array.from(e.target.files)));
-
-        uploadZone.addEventListener('dragover', e => {
-            e.preventDefault();
-            uploadZone.classList.add('drag-over');
-        });
-        uploadZone.addEventListener('dragleave', () => uploadZone.classList.remove('drag-over'));
-        uploadZone.addEventListener('drop', e => {
-            e.preventDefault();
-            uploadZone.classList.remove('drag-over');
-            addFiles(Array.from(e.dataTransfer.files).filter(f => f.type.startsWith('image/')));
-        });
-
-        function addFiles(files) {
-            files.forEach(f => {
-                selectedFiles.push(f);
-                const reader = new FileReader();
-                reader.onload = ev => {
-                    const idx = selectedFiles.indexOf(f);
-                    const div = document.createElement('div');
-                    div.className = 'preview-item';
-                    div.dataset.idx = idx;
-                    div.innerHTML = `<img src="${ev.target.result}"><button class="remove-btn" onclick="removeFile(${idx}, this)">✕</button>`;
-                    previewGrid.appendChild(div);
-                };
-                reader.readAsDataURL(f);
-            });
-            previewSection.style.display = selectedFiles.length ? 'block' : 'none';
-            submitWrap.style.display = selectedFiles.length ? 'block' : 'none';
-        }
-
-        function removeFile(idx, btn) {
-            selectedFiles[idx] = null;
-            btn.closest('.preview-item').remove();
-            const alive = selectedFiles.filter(f => f !== null);
-            if (!alive.length) {
-                previewSection.style.display = 'none';
-                submitWrap.style.display = 'none';
-            }
-        }
-
-        async function submitPhotos() {
-            const name = document.getElementById('sender-name').value.trim() || 'Convidado';
-            const files = selectedFiles.filter(f => f !== null);
-            if (!files.length) return;
-
-            const btn = document.getElementById('submit-btn');
-            btn.disabled = true;
-            btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg> Enviando...';
-
-            for (const file of files) {
-                const reader = new FileReader();
-                await new Promise(res => {
-                    reader.onload = ev => {
-                        addToGallery(ev.target.result, name, file.name);
-                        res();
-                    };
-                    reader.readAsDataURL(file);
-                });
-            }
-
-            selectedFiles = [];
-            previewGrid.innerHTML = '';
-            previewSection.style.display = 'none';
-            submitWrap.style.display = 'none';
-            document.getElementById('sender-name').value = '';
-            fileInput.value = '';
-
-            btn.disabled = false;
-            btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M4 12v8a2 2 0 002 2h12a2 2 0 002-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg> Enviar fotos';
-
-            showToast('Fotos enviadas com sucesso! 💚');
-        }
-
-        function addToGallery(src, name, filename) {
-            const grid = document.getElementById('gallery-grid');
-            const empty = grid.querySelector('.empty-gallery');
-            if (empty) empty.remove();
-
-            const initials = name.split(' ').map(w => w[0]).join('').toUpperCase().slice(0, 2);
-            const card = document.createElement('div');
-            card.className = 'gallery-card';
-            card.innerHTML = `
-      <img src="${src}" alt="Foto de ${name}">
-      <div class="gallery-meta">
-        <div class="avatar-circle">${initials}</div>
-        <span class="gallery-name">${name}</span>
-      </div>
-    `;
-            grid.insertBefore(card, grid.firstChild);
-        }
-
-        function showToast(msg) {
-            const t = document.getElementById('toast');
-            t.textContent = msg;
-            t.classList.add('show');
-            setTimeout(() => t.classList.remove('show'), 3500);
         }
     </script>
+
 </body>
 
 </html>
